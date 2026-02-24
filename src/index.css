@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #999999; 
+  border-radius: 10px;
+  border: 2px solid white;
+}
+
+button {
+  cursor: pointer;
+}
+
+body{
+  background-color: #FFFFFF;
+}
+
+@theme {
+    --color-custom-blue: #0563E0;
+  --color-custom-gray: #F2F4F5;
+  --border-custom-gray:#2D7CE5;
+  --color-custom-black:#191C1F
+}
